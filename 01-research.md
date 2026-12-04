@@ -14,7 +14,7 @@ During an infectious disease outbreak, people decide whether to adopt protective
 
 Examples of projects in this theme include:
  * Leading a team of behavioral scientists and epidemiologists in a scoping review to identify opportunities to leverage data streams and incorporate insights from behavioral science into models ([Harris et al 2026, RSOS](https://doi.org/10.1098/rsos.260369))
- * Using modeling and school-based vaccination data to demonstrate that substantial assortativity based on vaccination status has likely reduced the burden of breakthrough measles infections ([Harris et al 2026, in review](https://www.medrxiv.org/content/10.64898/2026.01.22.26344544v2))
+ * Using modeling and school-based vaccination data to demonstrate that substantial assortativity based on vaccination status has likely reduced the burden of breakthrough measles infections ([Harris et al 2026, PNAS Nexus](https://www.medrxiv.org/content/10.64898/2026.01.22.26344544v2))
  * Building a model to show how behavior based on group-level risk perception can mask the true extent of underlying differences in risk between groups, as the more-vulnerable group preferentially adopts protective measures ([Harris et al 2023, Evol Hum Sci](https://doi.org/10.1017/ehs.2023.2))
 
 <span style="font-size: 120%;">**Climate change and vector-borne disease**</span>
@@ -36,7 +36,7 @@ Amid ongoing erosion of support for public health, people may struggle to identi
 
 Projects include:
 * Identifying perceived biomedical experts as influential and prevalent within an anti-vaccine community on Twitter ([Harris et al 2024, PNAS Nexus](https://doi.org/10.1093/pnasnexus/pgae007))
-* Developing computational methods to estimate the local economic impacts of proposed cuts to scientific funding, which was shown experimentally to reduce support for funding cuts ([Harris et al 2025, in review](https://doi.org/10.1101/2025.07.24.25332092); [Sinclair et al 2025, in review](https://osf.io/preprints/psyarxiv/bj857_v1))
+* Developing computational methods to estimate the local economic impacts of proposed cuts to scientific funding, which was shown experimentally to reduce support for funding cuts ([Harris et al 2026, Nat Commun (in press)](https://doi.org/10.1101/2025.07.24.25332092); [Sinclair et al 2025, in review](https://osf.io/preprints/psyarxiv/bj857_v1))
 * Contributing to a website displaying real-time risk of Covid exposure at events of different sizes, which was shown experimentally to improve the accuracy of risk assessment ([Chande et al 2020, Nat Hum Behav](https://doi.org/10.1038/s41562-020-01000-9))
 * Helping build and assess a model of the impacts of early responses to the Covid-19 pandemic ([Childs*, Kain*, and Harris* et al 2021, Proc Royal Soc B](https://doi.org/10.1098/rspb.2021.0811))
 
