@@ -8,7 +8,9 @@ editor_options:
 ---
 
 ## Interviews and appearances
-[A new study links a record-breaking tropical disease outbreak in peru to climate-driven extreme weather](https://insideclimatenews.org/news/20032026/peru-dengue-fever-record-outbreak-climate-driven-weather/) *Inside Climate News*. 2026 Mar.
+[Scientists are counting the diseases climate change causes.](https://www.forbes.com/sites/johndrake/2026/05/15/scientists-are-counting-the-diseases-climate-change-causes/) *Forbes*. 2026 May.
+
+[A new study links a record-breaking tropical disease outbreak in Peru to climate-driven extreme weather.](https://insideclimatenews.org/news/20032026/peru-dengue-fever-record-outbreak-climate-driven-weather/) *Inside Climate News*. 2026 Mar.
 
 [How much does climate change fuel dengue outbreaks?](https://www.gavi.org/vaccineswork/how-much-does-climate-change-fuel-dengue-outbreaks) *Gavi*. 2026 Mar.
 
@@ -91,6 +93,8 @@ Mar 2022.
 2020 Apr.
 
 ## Opinions, correspondences, and blog posts
+Weitz JS, Havers F, Histed M, **Harris MJ**, Delaney S, Gonsalves G. [It’s too early to declare victory against the Trump administration’s war on science](https://www.statnews.com/2026/12/03/war-on-science-biomedical-research-budgets-politics/). *STAT News*. 2026 Dec.
+
 Weitz JS, **Harris MJ**, Sinclair AH, Berg JM. [Impoundment of funds endangers US investment in science and medical research](https://www.nature.com/articles/d41586-025-03003-w). *Nature* (correspondence). 2025 Sep.
 
 Sinclair AH, **Harris MJ**, Andris C, Cosme D, Peters E, Fagerlin A, Falk EB, Weitz JS. [NIH indirect cost cuts will affect the economy and employment.](https://doi.org/10.1038/s41562-025-02238-x) *Nat Hum Behav* (correspondence). 2025 Jun. 
