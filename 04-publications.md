@@ -3,6 +3,10 @@ layout: page
 title: Publications 
 permalink: publications
 ---
+1. **Harris MJ**, Sinclair AH, Andris C, Weitz JS. [Economic loss due to health funding cuts as distributed across geospatial units.](https://doi.org/10.1101/2025.07.24.25332092) *Nat Commun*. In press.
+
+1. **Harris MJ**, Arani A, Goel T, Zhang K, Beckett SJ, Lo NC, Dushoff J, Weitz JS. [Interpreting breakthrough infections given assortative mixing of partially vaccinated populations.](https://doi.org/10.1093/pnasnexus/pgag381) *PNAS Nexus.* 2026 Nov.
+   
 1. **Harris MJ**\*, Sinclair AH\*, Pullano G\*, Beckett SJ\*, LeJeune L\*, Agusto FB, Bauch CT, Baur C, Berestycki H, Dushoff J, Griette Q, Levin SA, Velasco-Hernández JX, Wu J, Weitz JS. [Emerging frontiers in infectious disease modeling: reassessing the data-driven feedback loop between human behavior and disease dynamics.](https://doi.org/10.1098/rsos.260369
 ) *R. Soc. Open Sci.* 2026 Jun.
    
@@ -36,13 +40,8 @@ permalink: publications
 
 1. Zhang JY, Lee JH, Gu X, Wei ZZ, **Harris MJ**, Yu SP, Wei L. [Intranasally Delivered Wnt3a Improves Functional Recovery after Traumatic Brain Injury by Modulating Autophagic, Apoptotic, and Regenerative Pathways in the Mouse Brain.](https://doi.org/10.1089/neu.2016.4871) *J Neurotrauma.* 2018 Mar.
 
-### Submitted or In Review
-
-1. **Harris MJ**, Sinclair AH, Andris C, Weitz JS. [Economic loss due to health funding cuts as distributed across geospatial units.](https://doi.org/10.1101/2025.07.24.25332092) In revision.
-   
-5. Sinclair AH, **Harris MJ**, Cosme D, Fagerlin A, Peters E, Andris C, Cooke CL. Falk EB, Weitz JS. [Communicating the economic impact of NIH funding cuts changes attitudes and motivates action.](https://osf.io/preprints/psyarxiv/bj857_v1) In review.
-   
-4.	**Harris MJ**, Arani A, Goel T, Zhang K, Beckett SJ, Lo NC, Dushoff J, Weitz JS. [Interpreting breakthrough infections given assortative mixing of partially vaccinated populations.](https://www.medrxiv.org/content/10.64898/2026.01.22.26344544v1) In review.
+### Submitted or In Review  
+1. Sinclair AH, **Harris MJ**, Cosme D, Fagerlin A, Peters E, Andris C, Cooke CL. Falk EB, Weitz JS. [Communicating the economic impact of NIH funding cuts changes attitudes and motivates action.](https://osf.io/preprints/psyarxiv/bj857_v1) In review.
 
 5. Herrera-Diestra JL, Jamieson N, **Harris MJ**, Bi K, Ndeffo-Mbah ML, Ertem MZ, Al-Amery A. [Estimating infectious disease importation risk during the 2026 FIFA World Cup.](https://doi.org/10.64898/2026.06.03.26354828)
 
